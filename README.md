@@ -9,6 +9,7 @@ Battlespire 日本語化パッチ v1.0
 右側の Releases から、最新版の Battlespire_jp_v1.0.zip をダウンロードしてください。
 
 ##導入方法
+
 同梱されているREADME_導入手順.txtを読んでください。
 
 ##免責事項
