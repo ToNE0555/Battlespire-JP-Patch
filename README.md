@@ -1,4 +1,4 @@
-Battlespire 日本語化パッチ v1.0
+Battlespire 日本語化パッチ v1.1
 =====================================
 対象: GOG版「An Elder Scrolls Legend: Battlespire」(DOSBox 0.74 / GAME.EXE V1.5)
 
@@ -6,7 +6,7 @@ Battlespire 日本語化パッチ v1.0
 
 ##ダウンロード
 
-右側の Releases から、最新版の Battlespire_jp_v1.0.zip をダウンロードしてください。
+右側の Releases から、最新版の Battlespire_jp_v1.1.zip をダウンロードしてください。
 
 ##導入方法
 
